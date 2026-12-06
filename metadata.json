@@ -1,0 +1,6 @@
+{
+  "name": "Transparent Donation System",
+  "description": "Donate With Trust. See Where It Goes. A verified donation platform connecting donors with vetted beneficiaries and NGOs with full fund-usage tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
